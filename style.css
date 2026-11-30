@@ -362,8 +362,97 @@ body.home .strip h2 {
 /* The features page. */
 
 .intro {
-  padding: 28px 0 36px;
-  max-width: 760px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 28px 0 44px;
+}
+
+/* The three poses of iPhone Duo, one after another. Styles only, no
+   script: each picture fades in, holds and fades out in its third of the
+   loop. With Reduce Motion on, the open phone is shown and nothing moves. */
+
+.poseshow {
+  position: relative;
+  height: 400px;
+}
+
+.poseshow figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  animation: pose 12s infinite;
+}
+
+.poseshow figure:nth-child(2) {
+  animation-delay: 4s;
+}
+
+.poseshow figure:nth-child(3) {
+  animation-delay: 8s;
+}
+
+.poseshow .device {
+  height: 330px;
+}
+
+.poseshow .device img {
+  height: 100%;
+  width: auto;
+}
+
+.poseshow .device.wide {
+  height: auto;
+  width: 100%;
+  max-width: 470px;
+}
+
+.poseshow .device.wide img {
+  width: 100%;
+  height: auto;
+}
+
+.poseshow figcaption {
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+@keyframes pose {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  5% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  31% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  36% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poseshow figure {
+    animation: none;
+  }
+
+  .poseshow figure:nth-child(2) {
+    opacity: 1;
+  }
 }
 
 .intro h1 {
@@ -454,6 +543,19 @@ body.guide ol {
 @media (max-width: 760px) {
   .features {
     columns: 1;
+  }
+
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .poseshow {
+    height: 360px;
+  }
+
+  .poseshow .device {
+    height: 290px;
   }
 
   .intro h1 {
