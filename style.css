@@ -1,0 +1,353 @@
+/* The getdormer.app pages, in the colours of Dormer's icon: cream, navy and
+   coral (Tim's choice of mockup I, 30 November 2026). Plain on purpose: no
+   scripts, and no fonts or pictures fetched from anywhere else, so nothing
+   about a visitor is sent to anyone but the host that serves the page. */
+
+:root {
+  --cream: #faf3e3;
+  --navy: #1b2a41;
+  --coral: #ff6b4a;
+  --page: var(--cream);
+  --text: var(--navy);
+  --card: #fffdf7;
+  --line: #eadfc6;
+  --link: #b73a1f;
+  --panel: var(--navy);
+  --panel-text: var(--cream);
+  --badge: #ffe2d9;
+  --badge-text: #b73a1f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #121a29;
+    --text: #faf3e3;
+    --card: #1b2538;
+    --line: #2c3a52;
+    --link: #ff9079;
+    --panel: #1f3050;
+    --panel-text: #faf3e3;
+    --badge: #3a2420;
+    --badge-text: #ffb3a1;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--link);
+}
+
+header,
+main,
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+body.home header,
+body.home main,
+body.home footer {
+  max-width: 1080px;
+  padding: 0 20px;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 22px;
+  padding-bottom: 12px;
+}
+
+header .name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+header .name img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+nav a {
+  margin-left: 20px;
+  color: var(--text);
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+nav a:first-child {
+  margin-left: 0;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 24px 0 4px;
+}
+
+h2 {
+  font-size: 21px;
+  line-height: 1.3;
+  margin: 36px 0 8px;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 24px 0 4px;
+}
+
+p,
+ul {
+  margin: 0 0 14px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.updated {
+  opacity: 0.7;
+  margin-bottom: 24px;
+}
+
+.summary {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--coral);
+  border-radius: 12px;
+  padding: 16px 18px 4px;
+  margin: 0 0 8px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 48px;
+  padding-top: 16px;
+  padding-bottom: 40px;
+  opacity: 0.7;
+  font-size: 15px;
+}
+
+/* The home page. */
+
+.device {
+  border: 9px solid #0b0f17;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #0b0f17;
+  box-shadow: 0 24px 60px rgba(27, 42, 65, 0.3);
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--badge);
+  color: var(--badge-text);
+}
+
+.button {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 600;
+  background: var(--panel);
+  color: var(--panel-text);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+  padding: 36px 0 64px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.05;
+  margin: 16px 0;
+  letter-spacing: -0.02em;
+}
+
+.hero h1 span {
+  color: var(--coral);
+}
+
+.hero .lead {
+  font-size: 21px;
+  margin: 0 0 26px;
+  opacity: 0.82;
+}
+
+.hero .device {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+body.home h2 {
+  font-size: 34px;
+  text-align: center;
+  margin: 44px 0 28px;
+  letter-spacing: -0.01em;
+}
+
+.poses {
+  background: var(--coral);
+  color: #fff;
+  border-radius: 28px;
+  padding: 40px 36px 28px;
+}
+
+body.home .poses h2 {
+  margin: 0 0 26px;
+}
+
+.poses .device {
+  box-shadow: 0 24px 60px rgba(120, 30, 10, 0.45);
+}
+
+.fan {
+  display: grid;
+  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.5fr) minmax(0, 0.62fr);
+  gap: 26px;
+  align-items: end;
+}
+
+.fan p {
+  text-align: center;
+  margin: 12px 0 0;
+  font-weight: 600;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 20px;
+  border-top: 4px solid var(--coral);
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 16px 0 4px;
+  font-size: 19px;
+}
+
+.card p {
+  margin: 0;
+  opacity: 0.75;
+  font-size: 16px;
+}
+
+.card .device {
+  border-width: 6px;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.strip {
+  background: var(--panel);
+  color: var(--panel-text);
+  border-radius: 24px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  margin: 36px 0 0;
+}
+
+body.home .strip h2 {
+  text-align: left;
+  margin: 0 0 10px;
+}
+
+.strip p {
+  margin: 0 0 14px;
+  font-size: 19px;
+  opacity: 0.88;
+}
+
+.strip a {
+  color: var(--panel-text);
+}
+
+@media (max-width: 760px) {
+  /* minmax(0, ...) lets a column be narrower than its picture's own
+     width; plain 1fr pushed the page wider than a phone's screen. */
+  .hero,
+  .cards,
+  .strip,
+  .fan {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero {
+    gap: 32px;
+    padding: 20px 0 40px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  body.home h2 {
+    font-size: 28px;
+  }
+
+  .poses {
+    padding: 28px 20px 20px;
+  }
+
+  .fan > div {
+    max-width: 420px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .fan > div:first-child,
+  .fan > div:last-child {
+    max-width: 240px;
+  }
+
+  .strip {
+    padding: 24px;
+  }
+}

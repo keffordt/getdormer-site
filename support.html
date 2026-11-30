@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support - Dormer</title>
+<meta name="description" content="Help with Dormer, the remote desktop app for iPhone and iPad: what you need, common problems and how to get in touch.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="./"><img src="img/icon.png" alt="">Dormer</a>
+  <nav>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<main>
+
+<h1>Support</h1>
+<p class="updated">Help with Dormer for iPhone and iPad</p>
+
+<div class="summary">
+  <p>Dormer puts your computers on your iPhone and iPad: a Windows PC through Remote Desktop, a Mac through Screen Sharing, other computers through VNC, and a terminal through SSH. If the answer is not on this page, write to <a href="mailto:support@getdormer.app">support@getdormer.app</a>.</p>
+</div>
+
+<h2>What you need</h2>
+<ul>
+  <li>An iPhone with iOS 27.2 or later, or an iPad with iPadOS 27.2 or later.</li>
+  <li><strong>For a Windows PC:</strong> Windows 10 or 11 Pro, Enterprise or Education, or Windows Server, with Remote Desktop turned on (Settings &gt; System &gt; Remote Desktop). Windows Home cannot accept Remote Desktop connections.</li>
+  <li><strong>For a Mac:</strong> Screen Sharing turned on (System Settings &gt; General &gt; Sharing), and the short name and password of an account on the Mac.</li>
+  <li><strong>For another computer,</strong> such as Linux or a Raspberry Pi: a VNC server running on it.</li>
+  <li><strong>For a terminal:</strong> an SSH server on the computer.</li>
+  <li>The device and the computer on the same network, or a VPN on the device that reaches the computer's network. Dormer has no servers of its own: it connects straight to your computer.</li>
+</ul>
+
+<h2>Common problems</h2>
+
+<h3>"Could not connect", or nothing happens</h3>
+<ul>
+  <li>Check the computer is on and awake, and that the dot on its tile is green.</li>
+  <li>Check the device is on the same network as the computer, or that your VPN is connected.</li>
+  <li>On a Windows PC, check Remote Desktop is turned on, and that it is not Windows Home.</li>
+  <li>Check that iOS is allowing Dormer on the local network: Settings &gt; Privacy &amp; Security &gt; Local Network &gt; Dormer.</li>
+</ul>
+
+<h3>Windows refuses the password</h3>
+<p>For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
+
+<h3>No sound</h3>
+<p>If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop: that is a setting on the PC. Macs and other VNC computers do not send sound.</p>
+
+<h3>iOS keeps asking whether Dormer may paste</h3>
+<p>Open Settings, find Dormer, and set Paste from Other Apps to Allow.</p>
+
+<h3>A warning that a certificate or key has changed</h3>
+<p>Only trust it if you know why, for example because the computer was reinstalled. Otherwise, cancel.</p>
+
+<h3>A computer will not wake</h3>
+<p>Waking needs the computer's hardware (MAC) address saved in Dormer, the computer set to wake from the network, and either the device on the same network as the computer or a saved terminal on that network, which Dormer asks to send the signal. Many computers only wake from sleep, not from being fully shut down.</p>
+
+<h3>My computers are not on my other device</h3>
+<p>Syncing is off until you turn it on, and it must be turned on in Dormer's Settings on each device. Both devices need to be signed in to the same iCloud account, with iCloud Keychain on for passwords to follow.</p>
+
+<h2>Getting in touch</h2>
+<p>Write to <a href="mailto:support@getdormer.app">support@getdormer.app</a>. It helps to say:</p>
+<ul>
+  <li>which device you have, and its version of iOS or iPadOS;</li>
+  <li>the kind of computer you are connecting to (Windows, Mac, VNC or SSH);</li>
+  <li>what you did and what you saw. After a connection fails, the list shows why, with a technical line in small print beneath: that line is the most useful thing to include.</li>
+</ul>
+<p>Please do not send passwords. We will never ask for one.</p>
+
+<h2>Privacy</h2>
+<p>Dormer collects nothing: no servers, no accounts and no analytics. See the <a href="privacy.html">privacy policy</a>.</p>
+
+</main>
+
+<footer>
+  <p>Dormer is made by Bee IT Ltd. Windows is a trademark of Microsoft. iPhone, iPad, Mac, iCloud and Face ID are trademarks of Apple.</p>
+</footer>
+
+</body>
+</html>
