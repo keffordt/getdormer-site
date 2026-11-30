@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User guide - Dormer</title>
+<meta name="description" content="How to use Dormer, the remote desktop app for iPhone and iPad: adding computers, using a desktop, the keyboard, the terminal and more.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="guide">
+
+<header>
+  <a class="name" href="./"><img src="img/icon.png" alt="">Dormer</a>
+  <nav>
+    <a href="features.html">Features</a>
+    <a href="guide.html">Guide</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<main>
+
+<h1>Dormer user guide</h1>
+<p>Dormer puts your computers on your iPhone and iPad: a Windows PC through Remote Desktop, a Mac through Screen Sharing, any other computer that runs a VNC server, and a terminal on any computer that runs SSH. It was made first for iPhone Duo, and shapes each desktop to the phone, whether it is open flat, propped up like a laptop or closed.</p>
+<p>Where this guide says iPhone, the same goes for iPad unless it says otherwise. Dormer is in English, with British or American spellings to match your device.</p>
+<div class="figure tall"><div class="device"><img src="img/09-laptop-keyboard.jpg" alt="A Windows desktop on the top half of an iPhone Duo, with Dormer&#x27;s keyboard below" loading="lazy"></div></div>
+<h2 id="contents">Contents</h2>
+<ol>
+<li><a href="#what-you-need">What you need</a></li>
+<li><a href="#your-computers">Your computers</a></li>
+<li><a href="#adding-a-computer">Adding a computer</a></li>
+<li><a href="#connecting">Connecting</a></li>
+<li><a href="#using-a-desktop">Using a desktop</a></li>
+<li><a href="#the-keyboard">The keyboard</a></li>
+<li><a href="#copying-files-and-sound">Copying, files and sound</a></li>
+<li><a href="#propped-up-like-a-laptop">Propped up like a laptop</a></li>
+<li><a href="#on-an-ipad-with-a-trackpad-or-mouse">On an iPad, with a trackpad or mouse</a></li>
+<li><a href="#on-a-monitor-or-tv">On a monitor or TV</a></li>
+<li><a href="#picture-in-picture">Picture in Picture</a></li>
+<li><a href="#a-terminal-ssh">A terminal (SSH)</a></li>
+<li><a href="#reaching-a-computer-through-another">Reaching a computer through another</a></li>
+<li><a href="#waking-a-sleeping-computer">Waking a sleeping computer</a></li>
+<li><a href="#widgets-and-the-home-screen">Widgets and the Home Screen</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#accessibility">Accessibility</a></li>
+<li><a href="#privacy-and-security">Privacy and security</a></li>
+<li><a href="#when-something-goes-wrong">When something goes wrong</a></li>
+</ol>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>An iPhone with iOS 27.2 or later, or an iPad with iPadOS 27.2 or later. Dormer works on any iPhone or iPad, and makes the most of iPhone Duo.</li>
+<li>For a <strong>Windows PC</strong>: Windows 10 or 11 Pro, Enterprise or Education, or Windows Server, with Remote Desktop turned on (Settings &gt; System &gt; Remote Desktop). Windows Home cannot accept Remote Desktop connections.</li>
+<li>For a <strong>Mac</strong>: Screen Sharing turned on (System Settings &gt; General &gt; Sharing), and the short name and password of an account on the Mac.</li>
+<li>For <strong>another computer</strong> (Linux, a Raspberry Pi and so on): a VNC server running on it.</li>
+<li>For a <strong>terminal</strong>: an SSH server on the computer. Most Linux computers, Raspberry Pis and Macs have one, though it may need switching on.</li>
+<li>The phone and the computer on the same network, or a VPN on the phone that reaches the computer's network. Dormer has no servers of its own: it connects straight to your computer.</li>
+</ul>
+<h2 id="your-computers">Your computers</h2>
+<p>Dormer opens on your list of computers. Tap one to connect to it.</p>
+<div class="figure tall"><div class="device"><img src="img/guide/list.jpg" alt="The list of computers" loading="lazy"></div></div>
+<ul>
+<li><strong>Favourites, Recent and All</strong> sit at the top, with your folders beside them. Recent shows the computers you used last, newest first. Everywhere else, favourites come first, then the rest, in alphabetical order.</li>
+<li><strong>Search</strong> finds a computer by its name, address, user name or kind.</li>
+<li><strong>The dot</strong> on the right is green when the computer answers on the network, and grey when it does not. It is a quick check, made when the list opens: pull the list down to check again. You can turn the dots off in Settings.</li>
+<li><strong>The picture</strong> on a tile is how that desktop or terminal looked when you last left it. It stays on this iPhone only, and Settings can turn it off.</li>
+<li><strong>Settings</strong> is the gear, and <strong>+</strong> adds a computer. On iPhone Duo these sit in the strip down the right-hand side. On an iPad both are at the top right, and the button at the top left hides or shows the folders.</li>
+</ul>
+<p><strong>Touch and hold a computer</strong> for more: Edit, Favourite, Move to folder, Duplicate, Share settings and Delete. Delete asks first, and also removes the computer's saved password.</p>
+<p><strong>Your own order.</strong> Touch and hold a computer, then drag it onto another to put it there. The order is the same in every view except Recent, and with Sync on it reaches your other devices.</p>
+<p><strong>Reconnect.</strong> If a session ends by itself, or Dormer was closed while one was open, a <strong>Reconnect to…</strong> bar at the top of the list takes you straight back. Tap its × to dismiss it.</p>
+<p><strong>Sharing a computer.</strong> Touch and hold it and choose <strong>Share settings…</strong>. A Windows PC is shared as a <code>.rdp</code> file, which Microsoft's Remote Desktop apps open too; any other computer as a <code>.dormer</code> file. Passwords are never included. Opening either kind of file on a device with Dormer opens the computer's form, filled in, for you to check and save.</p>
+<p><strong>Folders.</strong> Tap the folder button beside the list (or New folder in the side list when the Duo is open flat) to make one. Touch and hold a folder to rename or delete it. Deleting a folder keeps its computers.</p>
+<p>On an iPhone Duo opened flat, the folders run down the left-hand side and the computers are tiles beside them. Propped up like a laptop, search and the computers are on the top half, and the folders on the bottom half.</p>
+<div class="figure"><div class="device"><img src="img/05-list.jpg" alt="The list on an iPhone Duo opened flat, with folders down the side" loading="lazy"></div></div>
+<h2 id="adding-a-computer">Adding a computer</h2>
+<p>Tap <strong>+</strong> and choose what you are adding: <strong>Windows PC</strong>, <strong>Mac</strong>, <strong>Other computer (VNC)</strong> or <strong>Terminal (SSH)</strong>. Each has its own form, in that computer's own words.</p>
+<p><strong>Or let Dormer find it.</strong> Tap <strong>+</strong> and choose <strong>Find on the network…</strong>. For about ten seconds Dormer looks on the network your iPhone is on for Windows PCs with Remote Desktop, Macs with Screen Sharing, and computers with VNC or SSH, and lists them by name where it can. Tap <strong>Add</strong> beside one to open its form already filled in. A computer you can only reach through a VPN won't be found: add it by its address.</p>
+<div class="figure tall"><div class="device"><img src="img/guide/add-windows.jpg" alt="A Windows PC&#x27;s details" loading="lazy"></div></div>
+<p><strong>Address</strong> is the computer's name on your network (such as <code>office-pc.local</code>), its full name (such as <code>pc.example.com</code>) or its IP address. <strong>Name</strong> is optional: it is what the list shows. Leave <strong>Port</strong> empty unless you have changed it on the computer; you can also put the port on the end of the address, as in <code>pc.example.com:3390</code>, and Dormer moves it to the Port field.</p>
+<p><strong>For a Windows PC:</strong></p>
+<ul>
+<li><strong>User name</strong> is the Windows account's name. For a Microsoft account, type <code>MicrosoftAccount\</code> and then the email address, for example <code>MicrosoftAccount\name@example.com</code>, and the account's real password (not a PIN).</li>
+<li><strong>Password</strong>: save it, or leave it empty and Dormer asks each time.</li>
+<li><strong>Sign in with</strong>: a password, or <strong>Microsoft sign-in page</strong> for a work PC joined to Microsoft Entra. With the sign-in page, Microsoft's own page opens when you connect, for your password and any second step, and no password is saved in Dormer. Use the PC's Windows name as the address.</li>
+<li><strong>Keyboard layout</strong>: the layout Windows should use.</li>
+<li><strong>Scale</strong>: how large Windows draws text and buttons. 200% is standard; a larger number makes everything bigger.</li>
+<li><strong>Microphone</strong>: lets this PC use the iPhone's microphone, for calls and dictation. iOS asks for permission the first time.</li>
+</ul>
+<div class="figure tall"><div class="device"><img src="img/guide/edit-windows-options.jpg" alt="Keyboard layout and scale" loading="lazy"></div></div>
+<p><strong>For a Mac:</strong> the short name and password of an account on the Mac. Dormer's keyboard then shows control, option and command, as on a Mac.</p>
+<p><strong>For another VNC computer:</strong> usually just the VNC server's own password. A Raspberry Pi with a recent Raspberry Pi OS wants the name and password of an account on the Pi.</p>
+<p><strong>For every computer:</strong></p>
+<div class="figure tall"><div class="device"><img src="img/guide/edit-more.jpg" alt="Picture quality, the list and waking" loading="lazy"></div></div>
+<ul>
+<li><strong>Picture quality</strong>: Automatic suits most connections. <strong>Fastest</strong> helps on mobile data or a slow VPN: Windows drops its wallpaper and animations and the picture is compressed harder. <strong>Best picture</strong> is for a fast home network.</li>
+<li><strong>In the list</strong>: the computer's folder, its colour, and whether it is a favourite.</li>
+<li><strong>Wake before connecting</strong>: see <a href="#waking-a-sleeping-computer">Waking a sleeping computer</a>.</li>
+<li><strong>Connect through</strong>: see <a href="#reaching-a-computer-through-another">Reaching a computer through another</a>.</li>
+</ul>
+<p>Tap <strong>Save</strong>. To change a computer later, touch and hold it and choose <strong>Edit</strong>.</p>
+<h2 id="connecting">Connecting</h2>
+<p>Tap a computer. The first time, iOS asks whether Dormer may find devices on your local network: choose <strong>Allow</strong>, or Dormer cannot reach anything at home.</p>
+<p><strong>The first time you connect to a computer</strong>, Dormer shows its certificate (Windows) or key (SSH) and asks whether to trust it. This is normal for a computer at home. <strong>Trust and remember</strong> connects without asking again. If that computer ever shows a different certificate or key, Dormer warns you and asks again: this can mean the computer was reinstalled, or that something is in the way, so only trust it if you know why it changed.</p>
+<p>If no password is saved, Dormer asks for one.</p>
+<p><strong>Saved accounts.</strong> If several computers use the same user name and password, such as a work account, save it once: on a computer's form, tap <strong>Account</strong> above the user name and choose <strong>New account…</strong>. On each other computer, choose that account from the same menu. Change the password in Settings &gt; <strong>Saved accounts</strong>, and every computer that uses it has the new one. <strong>Just for this computer</strong> goes back to a user name and password of its own.</p>
+<p><strong>If the connection drops</strong>, Dormer keeps the desktop on screen and tries to reconnect for about half a minute. <strong>If it cannot connect</strong>, you are back at the list, with a note at the top saying why. Tap its <strong>×</strong> to close it; it also goes by itself after a minute.</p>
+<h2 id="using-a-desktop">Using a desktop</h2>
+<p>The desktop fills the screen, shaped to it. When you fold or unfold an iPhone Duo, the desktop is reshaped to fit.</p>
+<div class="figure"><div class="device"><img src="img/02-windows-session-buttons.jpg" alt="A Windows desktop with the session buttons open" loading="lazy"></div></div>
+<p><strong>The round button</strong> with three dots holds the session's buttons. Tap it to show or hide them; drag it out of the way, and it remembers where you leave it. The buttons are:</p>
+<ul>
+<li><strong>Keyboard</strong>: shows or hides the keyboard.</li>
+<li><strong>The pointer mode</strong>: switches between Direct and Trackpad (below).</li>
+<li><strong>Picture in Picture</strong>: floats the desktop over other apps.</li>
+<li><strong>Save files from the PC</strong>: appears when you have copied files on the PC.</li>
+<li><strong>Disconnect</strong>, in red.</li>
+</ul>
+<p>There are two ways to use your finger:</p>
+<ul>
+<li><strong>Direct</strong> (the hand): your finger is a finger on the screen. Tap to click, drag to scroll, and touch and hold for the right-click menu. On a PC with a touch screen, Windows sees real touch.</li>
+<li><strong>Trackpad</strong> (the arrow): the screen is a trackpad, as on a laptop. Move one finger to move the pointer, tap to click, and tap twice to double-click. To drag something, such as a window, rest your finger until the phone gives a small tick, then move. The pointer changes shape as it does on the PC: the text beam, resize arrows, the hand over a link.</li>
+</ul>
+<p>In either mode:</p>
+<ul>
+<li><strong>Two fingers</strong>: tap for a right-click, drag to scroll. A flick keeps scrolling and slows down; touch the screen to stop it.</li>
+<li><strong>Pinch</strong> to zoom in, up to four times, and pinch back out to see the whole desktop. Move both fingers to slide around while zoomed in.</li>
+<li>Near a <strong>rounded corner</strong> of the screen, the desktop slides so the corner can be seen.</li>
+</ul>
+<p><strong>Several screens.</strong> If a computer reached by VNC has more than one screen and says where they are, a screen button joins the round menu: tap it to show each screen on its own in turn, then all of them again.</p>
+<p><strong>Pasting on a VNC computer.</strong> Text copied on your iPhone reaches the computer when you paste there with Ctrl+V, Command+V or Shift+Insert. Dormer reads the clipboard only then, so iOS asks to allow the paste only when you paste.</p>
+<h2 id="the-keyboard">The keyboard</h2>
+<p>Tap the keyboard button in the round menu. The iPhone's keyboard comes up with a bar of the PC's keys above it.</p>
+<ul>
+<li><strong>Ctrl, Alt, Win and Shift</strong> apply to the next key you tap: Ctrl then C is Ctrl+C. They light up while they wait. Tap Win twice for the Start menu.</li>
+<li><strong>Fn</strong> swaps the bar for F1 to F12.</li>
+<li>The bar also has Esc, Tab, the arrow keys, Delete, Home, End, Page Up and Page Down.</li>
+<li>The first key on the bar puts the keyboard away.</li>
+</ul>
+<p>Connected to a Mac, the bar shows control, option, command and shift, and the symbol keys of a UK Mac keyboard.</p>
+<p><strong>A hardware keyboard</strong> connected to the phone types straight into the computer, with Command as the Windows key.</p>
+<h2 id="copying-files-and-sound">Copying, files and sound</h2>
+<p><strong>Copy and paste</strong> text and pictures both ways. Copy on the PC and paste in any iPhone app; copy on the iPhone and press Ctrl+V on the PC. If iOS keeps asking whether Dormer may paste, open the iPhone's Settings, find Dormer, and set <strong>Paste from Other Apps</strong> to <strong>Allow</strong>.</p>
+<p><strong>Files from the PC.</strong> Copy files in Windows, open the round menu, and tap the blue button with a down arrow. They are saved in the Files app, under <strong>On My iPhone &gt; Dormer &gt; From PC</strong>.</p>
+<p><strong>Files to the PC.</strong> In the Files app, touch and hold a file and choose <strong>Copy</strong>. Back in Dormer, paste it into a folder on the PC (right-click and Paste, or Ctrl+V). This works for files, not folders.</p>
+<p><strong>Sound</strong> from the PC plays through the phone, even with the ring switch on silent. If the PC shows a speaker with a cross in its taskbar, Windows is not allowing sound over Remote Desktop: that is a setting on the PC.</p>
+<p>Copying works with Windows PCs over Remote Desktop. With a Mac or another VNC computer you can copy text, but files and sound are not available.</p>
+<h2 id="propped-up-like-a-laptop">Propped up like a laptop</h2>
+<p>Stand an iPhone Duo half-open, like a small laptop. The desktop moves to the top half, and the bottom half becomes a full PC keyboard.</p>
+<div class="figure tall"><div class="device"><img src="img/10-laptop-trackpad.jpg" alt="The laptop pose with Dormer&#x27;s trackpad on the bottom half" loading="lazy"></div></div>
+<ul>
+<li><strong>Ctrl, Alt, Win, Shift and AltGr</strong> apply to the next key, and light up while they wait.</li>
+<li>The key with a hand on it, beside AltGr, swaps the keyboard for a <strong>trackpad</strong> with left and right buttons. The keyboard button there swaps back. Hold a mouse button with one thumb and move on the trackpad with the other to drag.</li>
+<li>Each key gives a small tick, which you can turn off in Settings.</li>
+</ul>
+<p>Nothing of Dormer's runs across the fold: lists and forms stay on the top half.</p>
+<h2 id="on-an-ipad-with-a-trackpad-or-mouse">On an iPad, with a trackpad or mouse</h2>
+<p>On an iPad the desktop fills the screen in either orientation, and everything else in this guide works the same way. The list keeps your folders down the side; the button at the top left hides them for more room.</p>
+<div class="figure"><div class="device"><img src="img/guide/ipad-list.jpg" alt="The list on an iPad" loading="lazy"></div></div>
+<p>With a keyboard that has a trackpad, such as a Magic Keyboard, or with a mouse, <strong>the computer's own pointer follows yours</strong>, as if you were sitting at the computer. Your iPad's round pointer is hidden over the desktop, and the computer's pointer changes shape as it would there: the text beam, resize arrows, the hand over a link.</p>
+<ul>
+<li><strong>Click</strong> to click, and click and drag to move a window or select text.</li>
+<li><strong>Right-click</strong> with a two-finger click on a trackpad, or the right button of a mouse.</li>
+<li><strong>Scroll</strong> with two fingers on a trackpad, or the mouse's wheel.</li>
+</ul>
+<p>Touching the screen still works as in <a href="#using-a-desktop">Using a desktop</a>, so you can switch between your finger and the pointer at any time. A mouse connected to an iPhone works the same way.</p>
+<h2 id="on-a-monitor-or-tv">On a monitor or TV</h2>
+<p>Connect the iPhone to a monitor or TV, with a USB-C cable or by AirPlay (Control Centre &gt; Screen Mirroring), then open a desktop. The desktop fills the monitor, shaped to it, and the phone becomes a full-size trackpad with Dormer's keyboard below it. Propped up like a laptop, the trackpad is on the top half and the keyboard on the bottom.</p>
+<p>When you leave Dormer, or end the session, the monitor goes back to showing a copy of the iPhone's screen. This works with Windows PCs, Macs and VNC computers, not terminals.</p>
+<h2 id="picture-in-picture">Picture in Picture</h2>
+<p>To keep an eye on the computer while you use another app, <strong>swipe up to leave Dormer during a session</strong>: the desktop carries on in a small floating window. You can also tap the <strong>Picture in Picture</strong> button in the round menu while still in Dormer. Either way, the desktop floats and Dormer goes back to your list of computers.</p>
+<p><strong>Two computers at once.</strong> While one desktop floats, tap another computer in the list to open it full screen. The Picture in Picture button in its round menu then swaps the two: the one on screen floats and the floating one comes back full screen. To bring the floating one back, tap the window's return button or choose that computer in the list. Closing the floating window disconnects that computer.</p>
+<p>Move the window with your finger, pinch it to resize it, or push it to the side of the screen to tuck it away. Tap it and choose the button to go back to Dormer. The session stays connected the whole time.</p>
+<h2 id="a-terminal-ssh">A terminal (SSH)</h2>
+<p>Tap <strong>+</strong> and choose <strong>Terminal (SSH)</strong>. Give the address and the user name: the account's short name on that computer.</p>
+<div class="figure tall"><div class="device"><img src="img/guide/add-ssh.jpg" alt="A terminal&#x27;s details" loading="lazy"></div></div>
+<p><strong>Sign in with</strong> one of:</p>
+<ul>
+<li><strong>Password</strong>: the account's password, saved or asked for each time.</li>
+<li><strong>This iPhone's key</strong>: tap <strong>Make this iPhone's key</strong> once. Dormer shows one line of text. Add that line to the file <code>~/.ssh/authorized_keys</code> in the account's home folder on the computer (copy it, or send it to yourself). The same line works for every computer, and the private half never leaves the iPhone.</li>
+<li><strong>A key of my own</strong>: bring in a private key you already use, from the Files app or pasted as text, with its passphrase if it has one.</li>
+</ul>
+<div class="figure"><div class="device"><img src="img/04-terminal.jpg" alt="A terminal session" loading="lazy"></div></div>
+<p><strong>In the terminal</strong>, the strip along the top has smaller and larger text, Paste, <strong>Snippets</strong> ({ }), Files, the keyboard and Disconnect (red). Snippets are commands you use often, one list for every terminal: tap one to type it, then press Return yourself. <strong>Edit snippets…</strong> adds, changes and reorders them, and with Sync on they reach your other devices. Each terminal can have its own <strong>Colours</strong> (Dark, Light, Solarized, Green screen), chosen on its form. With the phone flat, the iPhone's keyboard comes up with a bar above it: Ctrl and Alt apply to the next key, so Ctrl then C stops a program. Propped up like a laptop, Dormer's own keyboard fills the bottom half, with a Paste key beside AltGr.</p>
+<ul>
+<li><strong>Drag</strong> to scroll back through what has gone by.</li>
+<li><strong>Pinch</strong> to change the text size.</li>
+<li><strong>Touch and hold</strong> to select text and copy it.</li>
+<li>Typing <code>exit</code> ends the session.</li>
+</ul>
+<p><strong>Files.</strong> The folder button on the strip opens the computer's files. Tap a folder to open it, tap a file to save it to the iPhone (Files app, <strong>On My iPhone &gt; Dormer</strong>, in a folder named after the computer), and tap <strong>Send a file</strong> to copy files from the iPhone into the folder on show.</p>
+<h2 id="reaching-a-computer-through-another">Reaching a computer through another</h2>
+<p>A Windows PC, Mac or VNC computer can be reached through a computer you already connect to by SSH: for example, a PC at home reached through a Raspberry Pi that you can get to from outside. Dormer signs in to the SSH computer and connects on from there, with everything encrypted along the way.</p>
+<ol>
+<li>Add the SSH computer as a terminal, connect to it once and choose <strong>Trust and remember</strong>. Save its password, or use a key, so Dormer can sign in by itself.</li>
+<li>Edit the PC, Mac or VNC computer and set <strong>Connect through</strong> to that terminal.</li>
+<li>Give the computer's address as the SSH computer sees it.</li>
+</ol>
+<h2 id="waking-a-sleeping-computer">Waking a sleeping computer</h2>
+<p>Dormer can wake a computer that is asleep or switched off, if the computer is set up to be woken over the network (Wake-on-LAN, usually in its network adapter's settings or the BIOS).</p>
+<ol>
+<li>Edit the computer. Under <strong>Wake before connecting</strong>, enter its <strong>hardware (MAC) address</strong>, or tap <strong>Find it for me</strong> while the computer is awake.</li>
+<li>From then on, tapping the computer sends a wake-up signal first. If it was asleep, Dormer shows <strong>Waking…</strong> and connects as soon as it answers, waiting up to a minute.</li>
+</ol>
+<p>Your saved terminals help: any terminal with its sign-in saved sends the wake-up signal from its own network too. That also wakes computers you reach through a tunnel. If you set <strong>Connect through</strong> to a terminal, the waking is done there.</p>
+<h2 id="widgets-and-the-home-screen">Widgets and the Home Screen</h2>
+<p><strong>Widgets.</strong> Touch and hold the Home Screen, tap <strong>+</strong>, search for <strong>Dormer</strong> and add <strong>Favourites</strong>. The small widget shows your most used favourite; the medium one shows up to four. On the Lock Screen, touch and hold it, tap <strong>Customise</strong>, and add Dormer's widget. Tap a computer on a widget to connect straight away.</p>
+<p><strong>Siri and Shortcuts.</strong> Say "Connect to Office PC in Dormer", or use the <strong>Connect to a Computer</strong> action in the Shortcuts app.</p>
+<p><strong>Control Centre.</strong> Add Dormer's <strong>Connect to a Computer</strong> control (touch and hold Control Centre, then <strong>Add a Control</strong>) and choose the computer it opens. It can go on the Lock Screen or the Action button too.</p>
+<p><strong>Quick actions.</strong> Touch and hold Dormer's icon on the Home Screen to see your three most used favourites, the most used nearest the icon. Tap one to connect.</p>
+<h2 id="settings">Settings</h2>
+<p>Tap the gear.</p>
+<div class="figure tall"><div class="device"><img src="img/guide/settings.jpg" alt="Settings" loading="lazy"></div></div>
+<ul>
+<li><strong>Lock with Face ID</strong> (or Touch ID) asks before Dormer opens, and when you come back to it after the time you choose: immediately, after 1 minute or after 15 minutes. Nothing of Dormer shows in the app switcher while it is away, and sessions keep running behind the lock.</li>
+<li><strong>Sync with iCloud</strong> keeps your computers and folders the same on your iPhone and iPad, and any other device signed in to your iCloud account, with their passwords (through iCloud Keychain, which Apple encrypts end to end). It is off until you turn it on, on each device: your computers then appear on the others within a minute or so, and a change on one reaches the rest. This iPhone's SSH key is never synced.</li>
+<li><strong>Show a picture of each desktop</strong> keeps the pictures on the tiles. Turning it off deletes them.</li>
+<li><strong>Show whether each computer answers</strong> shows the dots on the tiles.</li>
+<li><strong>Tick when a key is pressed</strong> gives a small tick on Dormer's own keyboard. It is on iPhones only, as an iPad cannot give one.</li>
+<li><strong>Saved accounts</strong> lists the user names and passwords shared by several computers. Tap one to change it, or swipe it to delete it; computers that used it keep the user name and ask for the password.</li>
+<li><strong>Trusted computers</strong> lists the certificates and keys you have trusted, so you can forget one.</li>
+<li><strong>This iPhone's SSH key</strong> shows the line to add to a computer, to copy or share again.</li>
+<li><strong>How these settings work</strong> explains each setting in full.</li>
+<li><strong>About</strong> shows the version and the open-source software inside Dormer, with each licence.</li>
+</ul>
+<h2 id="accessibility">Accessibility</h2>
+<ul>
+<li><strong>VoiceOver</strong> reads each computer with its kind, whether it is a favourite, whether it answers and when you last used it. Dormer's keyboard keys and mouse buttons work with VoiceOver, and keys with symbols are read by name ("Command", "Page Up"). The desktop, the trackpad and the terminal take your touches directly while VoiceOver is on, and the terminal can read out its text.</li>
+<li><strong>Larger Text</strong> makes the list and forms larger. The key bar and the terminal's strip grow up to the largest size that still fits.</li>
+<li><strong>Differentiate Without Colour</strong> shows a computer that does not answer, or a terminal still connecting, as a hollow ring.</li>
+<li><strong>Reduce Motion</strong> makes the session buttons fade in rather than spring out.</li>
+</ul>
+<h2 id="privacy-and-security">Privacy and security</h2>
+<ul>
+<li>Dormer has <strong>no servers, no accounts and no analytics</strong>. It connects straight from your iPhone to your computer.</li>
+<li><strong>Passwords (saved accounts' included), keys and trusted certificates</strong> are kept in the iPhone's Keychain, and only go to iCloud Keychain if you turn Sync on.</li>
+<li><strong>The list</strong> of your computers (names, addresses and user names) stays in Dormer's own storage, and in your own iCloud only if Sync is on.</li>
+<li><strong>Remote Desktop and SSH connections are encrypted.</strong> VNC connections are encrypted when the server offers encryption. Many VNC servers do not, and send the picture unencrypted, so on networks you do not trust, reach them through an SSH computer.</li>
+<li><strong>The pictures</strong> on the tiles stay on this iPhone and are never synced.</li>
+</ul>
+<h2 id="when-something-goes-wrong">When something goes wrong</h2>
+<p><strong>"Could not connect" or nothing happens.</strong></p>
+<ul>
+<li>Check the computer is on and awake, and that the dot is green.</li>
+<li>Check the phone is on the same network, or that your VPN is connected.</li>
+<li>On a Windows PC, check Remote Desktop is turned on, and that it is not Windows Home.</li>
+<li>Check that iOS is allowing Dormer on the local network: iPhone Settings &gt; Privacy &amp; Security &gt; Local Network &gt; Dormer.</li>
+</ul>
+<p><strong>The password is refused (Windows).</strong> For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
+<p><strong>No sound.</strong> If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop. VNC computers have no sound.</p>
+<p><strong>iOS keeps asking to paste.</strong> iPhone Settings &gt; Dormer &gt; Paste from Other Apps &gt; Allow.</p>
+<p><strong>A warning that a certificate or key has changed.</strong> Only trust it if you know why: for example, the computer was reinstalled. Otherwise, cancel.</p>
+<p><strong>The note at the top of the list.</strong> After a connection fails, the list shows why, with a technical line in small print beneath. That small line is the most useful thing to include if you ask for help. The note goes after a minute, or when you tap its <strong>×</strong>.</p>
+
+</main>
+
+<footer>
+  <p>Dormer is made by Bee IT Ltd. Windows is a trademark of Microsoft. iPhone, iPad, Mac, iCloud and Face ID are trademarks of Apple.</p>
+</footer>
+
+</body>
+</html>

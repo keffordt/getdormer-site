@@ -351,3 +351,121 @@ body.home .strip h2 {
     padding: 24px;
   }
 }
+
+/* A second link beside the home page's button. */
+
+.more {
+  margin-left: 16px;
+  font-weight: 600;
+}
+
+/* The features page. */
+
+.intro {
+  padding: 28px 0 36px;
+  max-width: 760px;
+}
+
+.intro h1 {
+  font-size: 48px;
+  line-height: 1.05;
+  margin: 16px 0;
+  letter-spacing: -0.02em;
+}
+
+.intro h1 span {
+  color: var(--coral);
+}
+
+.intro .lead {
+  font-size: 21px;
+  margin: 0;
+  opacity: 0.82;
+}
+
+.features {
+  columns: 2;
+  column-gap: 20px;
+}
+
+.feature {
+  break-inside: avoid;
+  background: var(--card);
+  border-radius: 20px;
+  border-top: 4px solid var(--coral);
+  padding: 20px;
+  margin: 0 0 20px;
+}
+
+body.home .feature h2 {
+  font-size: 22px;
+  text-align: left;
+  margin: 0 0 10px;
+}
+
+.feature .device {
+  border-width: 6px;
+  border-radius: 16px;
+  box-shadow: none;
+  margin-bottom: 16px;
+}
+
+.feature ul {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* The user guide. */
+
+code {
+  font: 0.92em ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+
+body.guide h2 {
+  font-size: 26px;
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+body.guide ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+.figure {
+  margin: 18px 0 22px;
+}
+
+.figure.tall {
+  max-width: 340px;
+}
+
+.figure .device {
+  border-width: 6px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(27, 42, 65, 0.18);
+}
+
+@media (max-width: 760px) {
+  .features {
+    columns: 1;
+  }
+
+  .intro h1 {
+    font-size: 36px;
+  }
+
+  .more {
+    display: block;
+    margin: 14px 0 0;
+  }
+
+  nav a {
+    margin-left: 14px;
+  }
+}
