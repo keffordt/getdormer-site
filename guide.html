@@ -42,6 +42,7 @@
 <li><a href="#a-terminal-ssh">A terminal (SSH)</a></li>
 <li><a href="#reaching-a-computer-through-another">Reaching a computer through another</a></li>
 <li><a href="#waking-a-sleeping-computer">Waking a sleeping computer</a></li>
+<li><a href="#turning-on-a-vpn-first">Turning on a VPN first</a></li>
 <li><a href="#widgets-and-the-home-screen">Widgets and the Home Screen</a></li>
 <li><a href="#settings">Settings</a></li>
 <li><a href="#accessibility">Accessibility</a></li>
@@ -204,6 +205,23 @@
 <li>From then on, tapping the computer sends a wake-up signal first. If it was asleep, Dormer shows <strong>Waking…</strong> and connects as soon as it answers, waiting up to a minute.</li>
 </ol>
 <p>Your saved terminals help: any terminal with its sign-in saved sends the wake-up signal from its own network too. That also wakes computers you reach through a tunnel. If you set <strong>Connect through</strong> to a terminal, the waking is done there.</p>
+<h2 id="turning-on-a-vpn-first">Turning on a VPN first</h2>
+<p>If a computer can only be reached through a VPN, Dormer can turn the VPN on for you when you tap the computer. iOS does not let one app turn on another app's VPN, so this is done with a shortcut of your own.</p>
+<p><strong>The quick way.</strong> In Dormer, open <strong>Settings &gt; VPN shortcuts</strong>, tap <strong>Add a VPN shortcut</strong>, then <strong>Get the ready-made shortcut</strong>. Dormer's website gives you a shortcut called Dormer VPN: add it, open it in the Shortcuts app, and choose your VPN in both of its actions. Back in Dormer, tap <strong>Use the Dormer VPN shortcut</strong>, give it a name such as Home, and save. It turns the VPN on, and off again. Then go to step 3.</p>
+<p><strong>With a shortcut of your own:</strong></p>
+<ol>
+<li>In Apple's <strong>Shortcuts</strong> app, make a shortcut with the action <strong>Set VPN</strong>, set to connect your VPN. Give it a name, such as "Home VPN on".</li>
+<li>In Dormer, open <strong>Settings &gt; VPN shortcuts</strong> and tap <strong>Add a VPN shortcut</strong>. Give it a name of your own, such as Home, and enter the shortcut's name exactly as it is in Shortcuts. To avoid typing it, copy the name in Shortcuts (touch and hold the shortcut, choose Rename, and copy) and paste it into the field. <strong>Try the shortcut</strong> runs it and says whether Shortcuts found it, so a slip in the name is caught there and then.</li>
+<li>Choose it where it is needed:</li>
+</ol>
+<ul>
+<li>on a <strong>computer</strong>: edit it, and under <strong>Before connecting</strong> choose the VPN;</li>
+<li>or on a <strong>folder</strong>: touch and hold the folder, choose <strong>VPN</strong>, and pick one. Every computer in the folder then uses it.</li>
+</ul>
+<p>A computer starts on <strong>Same as its folder</strong>, and the form shows what that comes to. Choose a VPN, or <strong>None</strong>, to have it go its own way.</p>
+<p>When you tap the computer, Dormer first looks for it. If it answers, because you are at home or the VPN is already on, Dormer connects straight away. If not, Dormer hands over to Shortcuts to run your shortcut, comes back, waits up to half a minute for the computer to answer, and connects.</p>
+<p><strong>Turning it off again.</strong> A VPN shortcut can also name a shortcut that turns the VPN off: one whose <strong>Set VPN</strong> action is set to disconnect. If Dormer turned the VPN on, then once nothing is connected the list shows <strong>Dormer turned on Home</strong> with a <strong>Turn off</strong> button. Tap it to run that shortcut, or its × to leave the VPN on. Dormer never turns off a VPN that was already on when you started.</p>
+<p>With several VPNs, for different sites or customers, add a shortcut for each. A computer reached through a terminal uses its own VPN choice, or the terminal's.</p>
 <h2 id="widgets-and-the-home-screen">Widgets and the Home Screen</h2>
 <p><strong>Widgets.</strong> Touch and hold the Home Screen, tap <strong>+</strong>, search for <strong>Dormer</strong> and add <strong>Favourites</strong>. The small widget shows your most used favourite; the medium one shows up to four. On the Lock Screen, touch and hold it, tap <strong>Customise</strong>, and add Dormer's widget. Tap a computer on a widget to connect straight away.</p>
 <p><strong>Siri and Shortcuts.</strong> Say "Connect to Office PC in Dormer", or use the <strong>Connect to a Computer</strong> action in the Shortcuts app.</p>
@@ -218,6 +236,7 @@
 <li><strong>Show a picture of each desktop</strong> keeps the pictures on the tiles. Turning it off deletes them.</li>
 <li><strong>Show whether each computer answers</strong> shows the dots on the tiles.</li>
 <li><strong>Tick when a key is pressed</strong> gives a small tick on Dormer's own keyboard. It is on iPhones only, as an iPad cannot give one.</li>
+<li><strong>VPN shortcuts</strong> lists the shortcuts that turn your VPNs on: see <a href="#turning-on-a-vpn-first">Turning on a VPN first</a>.</li>
 <li><strong>Saved accounts</strong> lists the user names and passwords shared by several computers. Tap one to change it, or swipe it to delete it; computers that used it keep the user name and ask for the password.</li>
 <li><strong>Trusted computers</strong> lists the certificates and keys you have trusted, so you can forget one.</li>
 <li><strong>This iPhone's SSH key</strong> shows the line to add to a computer, to copy or share again.</li>
