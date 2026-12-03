@@ -51,6 +51,17 @@
   <li>Check that iOS is allowing Dormer on the local network: Settings &gt; Privacy &amp; Security &gt; Local Network &gt; Dormer.</li>
 </ul>
 
+<h3>A computer that used to work has stopped answering</h3>
+<p>Home routers can give a computer a different address from one day to the next. If you saved the computer by its number, Dormer looks for it on your network and, if it finds it, connects and saves the new address, telling you so at the top of the list. You do not need to do anything.</p>
+<ul>
+  <li>It recognises the computer by the certificate or key you trusted when you first connected, so it has to be a computer you have connected to before.</li>
+  <li>For a computer with no certificate, such as a device that is only woken, save its hardware (MAC) address on its form. Dormer can then find it by that, and asks you before using the address it finds. This needs a saved terminal (SSH) on the same network to ask, or a Windows PC.</li>
+  <li>It only looks on the network you are on. Away from home, over a VPN, it cannot look, so check the address by hand.</li>
+  <li>If nothing is found, the computer is most likely switched off or asleep.</li>
+  <li>To stop this happening at all, save the computer by its name instead of its number, or set your router to always give it the same address.</li>
+</ul>
+<p>The switch is in Dormer's Settings, under The list: Find computers that have moved.</p>
+
 <h3>Windows refuses the password</h3>
 <p>For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
 
