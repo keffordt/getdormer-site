@@ -181,7 +181,7 @@
 <p><strong>Sign in with</strong> one of:</p>
 <ul>
 <li><strong>Password</strong>: the account's password, saved or asked for each time.</li>
-<li><strong>This iPhone's key</strong>: tap <strong>Make this iPhone's key</strong> once. Dormer shows one line of text. Add that line to the file <code>~/.ssh/authorized_keys</code> in the account's home folder on the computer (copy it, or send it to yourself). The same line works for every computer, and the private half never leaves the iPhone.</li>
+<li><strong>This iPhone's key</strong>: tap <strong>Make this iPhone's key</strong> once. Dormer shows one line of text. Add that line to the file <code>~/.ssh/authorized_keys</code> in the account's home folder on the computer (copy it, or send it to yourself). The same line works for every computer, and the private half never leaves the iPhone. If you use Dormer on more than one device, each has its own key and its own line, unless you turn on <strong>Use one key on all my devices</strong> (in Settings, under <strong>This iPhone's SSH key</strong>): the choice is then called <strong>Dormer's shared key</strong>, and one line does for all of them.</li>
 <li><strong>A key of my own</strong>: bring in a private key you already use, from the Files app or pasted as text, with its passphrase if it has one.</li>
 </ul>
 <div class="figure"><div class="device"><img src="img/04-terminal.jpg" alt="A terminal session" loading="lazy"></div></div>
@@ -234,7 +234,7 @@
 <div class="figure tall"><div class="device"><img src="img/guide/settings.jpg" alt="Settings" loading="lazy"></div></div>
 <ul>
 <li><strong>Lock with Face ID</strong> (or Touch ID) asks before Dormer opens, and when you come back to it after the time you choose: immediately, after 1 minute or after 15 minutes. Nothing of Dormer shows in the app switcher while it is away, and sessions keep running behind the lock.</li>
-<li><strong>Sync with iCloud</strong> keeps your computers and folders the same on your iPhone and iPad, and any other device signed in to your iCloud account, with their passwords (through iCloud Keychain, which Apple encrypts end to end). It is off until you turn it on, on each device: your computers then appear on the others within a minute or so, and a change on one reaches the rest. This iPhone's SSH key is never synced.</li>
+<li><strong>Sync with iCloud</strong> keeps your computers and folders the same on your iPhone and iPad, and any other device signed in to your iCloud account, with their passwords (through iCloud Keychain, which Apple encrypts end to end). It is off until you turn it on, on each device: your computers then appear on the others within a minute or so, and a change on one reaches the rest. This iPhone's SSH key is not part of this: it has a switch of its own, below.</li>
 <li><strong>Show a picture of each desktop</strong> keeps the pictures on the tiles. Turning it off deletes them.</li>
 <li><strong>Show whether each computer answers</strong> shows the dots on the tiles.</li>
 <li><strong>Find computers that have moved</strong> lets Dormer find a computer again when its address on the network has changed.</li>
@@ -242,7 +242,7 @@
 <li><strong>VPN shortcuts</strong> lists the shortcuts that turn your VPNs on: see <a href="#turning-on-a-vpn-first">Turning on a VPN first</a>.</li>
 <li><strong>Saved accounts</strong> lists the user names and passwords shared by several computers. Tap one to change it, or swipe it to delete it; computers that used it keep the user name and ask for the password.</li>
 <li><strong>Trusted computers</strong> lists the certificates and keys you have trusted, so you can forget one.</li>
-<li><strong>This iPhone's SSH key</strong> shows the line to add to a computer, to copy or share again.</li>
+<li><strong>This iPhone's SSH key</strong> shows the line to add to a computer, to copy or share again. Each device has a key of its own to start with. Turn on <strong>Use one key on all my devices</strong>, on each device, and one key is shared between them through iCloud Keychain (which must be on: Settings &gt; your name &gt; iCloud &gt; Passwords), so a computer needs only one line. If another device has already shared a key and this one has its own, Dormer asks which to share. The device's own key is kept, and comes back if you turn the switch off. <strong>Make a new key</strong> throws the key away and makes another, for when a device is lost: each computer then needs the new line, and the old one taken out.</li>
 <li><strong>How these settings work</strong> explains each setting in full.</li>
 <li><strong>About</strong> shows the version and the open-source software inside Dormer, with each licence.</li>
 </ul>
