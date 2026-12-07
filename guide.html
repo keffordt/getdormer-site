@@ -173,7 +173,15 @@
 <p>When you leave Dormer, or end the session, the monitor goes back to showing a copy of the iPhone's screen. This works with Windows PCs, Macs and VNC computers, not terminals.</p>
 <h2 id="picture-in-picture">Picture in Picture</h2>
 <p>To keep an eye on the computer while you use another app, <strong>swipe up to leave Dormer during a session</strong>: the desktop carries on in a small floating window. You can also tap the <strong>Picture in Picture</strong> button in the round menu while still in Dormer. Either way, the desktop floats and Dormer goes back to your list of computers.</p>
-<p><strong>Two computers at once.</strong> While one desktop floats, tap another computer in the list to open it full screen. The Picture in Picture button in its round menu then swaps the two: the one on screen floats and the floating one comes back full screen. To bring the floating one back, tap the window's return button or choose that computer in the list. Closing the floating window disconnects that computer.</p>
+<p><strong>Several computers open at once.</strong> You can leave a computer connected and open another: up to four at a time, desktops and terminals alike.</p>
+<ul>
+<li><strong>From a desktop</strong>, open the round menu and tap the button with two squares. <strong>In a terminal</strong>, tap the computer's name at the left of the strip.</li>
+<li>Cards come up for every computer that is open, each with a picture of it. Tap one to go to it. Tap <strong>All computers</strong> to go back to the list and leave this one connected. The red × on a card disconnects that computer.</li>
+<li>With the phone flat the cards lie along the bottom. Propped up like a laptop they take the bottom half, in place of the keyboard, until you tap <strong>Done</strong>.</li>
+<li><strong>In the list</strong>, the same cards are in a row called <strong>Open now</strong> at the top. Tapping an open computer in the list takes you back to it too.</li>
+</ul>
+<p>A computer left open carries on as if you were looking at it, so a long job keeps running. iOS still stops everything a while after you leave Dormer itself, as it does with one computer.</p>
+<p><strong>Two computers at once, one floating.</strong> While one desktop floats, tap another computer in the list to open it full screen. The Picture in Picture button in its round menu then swaps the two: the one on screen floats and the floating one comes back full screen. To bring the floating one back, tap the window's return button or choose that computer in the list. Closing the floating window disconnects that computer.</p>
 <p>Move the window with your finger, pinch it to resize it, or push it to the side of the screen to tuck it away. Tap it and choose the button to go back to Dormer. The session stays connected the whole time.</p>
 <h2 id="a-terminal-ssh">A terminal (SSH)</h2>
 <p>Tap <strong>+</strong> and choose <strong>Terminal (SSH)</strong>. Give the address and the user name: the account's short name on that computer.</p>
@@ -221,7 +229,7 @@
 <li>or on a <strong>folder</strong>: touch and hold the folder, choose <strong>VPN</strong>, and pick one. Every computer in the folder then uses it.</li>
 </ul>
 <p>A computer starts on <strong>Same as its folder</strong>, and the form shows what that comes to. Choose a VPN, or <strong>None</strong>, to have it go its own way.</p>
-<p>When you tap the computer, Dormer first looks for it. If it answers, because you are at home or the VPN is already on, Dormer connects straight away. If not, Dormer hands over to Shortcuts to run your shortcut, comes back, waits up to half a minute for the computer to answer, and connects.</p>
+<p>When you tap the computer, Dormer first looks for it, more than once. If it answers, because you are at home or the VPN is already on, Dormer connects straight away. If not, Dormer hands over to Shortcuts to run your shortcut, comes back, waits up to half a minute for the computer to answer, and connects. A computer that Dormer can wake, and whose address is on the network the iPhone is on, is not away: it is asleep or off. Dormer wakes it first, for up to a minute, and only turns to the VPN if it still does not answer.</p>
 <p><strong>Turning it off again.</strong> A VPN shortcut can also name a shortcut that turns the VPN off: one whose <strong>Set VPN</strong> action is set to disconnect. If Dormer turned the VPN on, then once nothing is connected the list shows <strong>Dormer turned on Home</strong> with a <strong>Turn off</strong> button. Tap it to run that shortcut, or its × to leave the VPN on. Dormer never turns off a VPN that was already on when you started.</p>
 <p>With several VPNs, for different sites or customers, add a shortcut for each. A computer reached through a terminal uses its own VPN choice, or the terminal's.</p>
 <h2 id="widgets-and-the-home-screen">Widgets and the Home Screen</h2>
@@ -273,7 +281,7 @@
 <p><strong>No sound.</strong> If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop. VNC computers have no sound.</p>
 <p><strong>iOS keeps asking to paste.</strong> iPhone Settings &gt; Dormer &gt; Paste from Other Apps &gt; Allow.</p>
 <p><strong>A warning that a certificate or key has changed.</strong> Only trust it if you know why: for example, the computer was reinstalled. Otherwise, cancel.</p>
-<p><strong>The note at the top of the list.</strong> After a connection fails, the list shows why, with a technical line in small print beneath. That small line is the most useful thing to include if you ask for help. The note goes after a minute, or when you tap its <strong>×</strong>.</p>
+<p><strong>The note at the top of the list.</strong> After a connection fails, the list shows why, with a technical line in small print beneath. That small line is the most useful thing to include if you ask for help. If you connected by the computer's name, it also says what that name came to on the network you are on, or that the network does not know the name: that tells a wrong or unknown name apart from a computer that is simply off. The note goes after a minute, or when you tap its <strong>×</strong>.</p>
 
 </main>
 

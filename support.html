@@ -80,8 +80,17 @@
 <h3>The computer is only reachable through a VPN</h3>
 <p>Dormer can turn your VPN on when you tap the computer, using a shortcut in Apple's Shortcuts app. The <a href="vpn.html">Dormer VPN shortcut</a> page has a ready-made one and the steps. If Dormer says the shortcut could not be run, its name in Dormer's Settings must match its name in Shortcuts exactly, and a VPN must be chosen in both of its actions.</p>
 
+<h3>Dormer turns the VPN on when I am already on the computer's network</h3>
+<p>Dormer looks for the computer several times before it turns a VPN on, and turns it on only if the computer does not answer. If it still happens, the computer is most likely off or asleep. Save its hardware (MAC) address on its form and Dormer wakes it first, turning to the VPN only if that fails. For a computer you only ever use at home, set <strong>Before connecting</strong> on its form to <strong>None</strong>. If Dormer has turned the VPN on, the list offers to turn it off again.</p>
+
+<h3>It connects by its number but not by its name</h3>
+<p>After a connection by name fails, the small print under the message says what the name came to on the network you are on, or that the network does not know the name. If the network does not know it, the name is not one your router or name server gives out: use the name it does give, or the number. If it gives an address that is not the computer's, the name is out of date on your network. Send us that line if you would like help.</p>
+
+<h3>Going back to a computer I left open</h3>
+<p>Up to four computers can be open at once. They are at the top of the list, in a row called <strong>Open now</strong>: tap one to go back to it, or its red × to disconnect it. From a desktop, the button with two squares in the round menu shows the same cards; in a terminal, tap the computer's name. iOS stops every connection a while after you leave Dormer itself.</p>
+
 <h3>My computers are not on my other device</h3>
-<p>Syncing is off until you turn it on, and it must be turned on in Dormer's Settings on each device. Both devices need to be signed in to the same iCloud account, with iCloud Keychain on for passwords to follow.</p>
+<p>Syncing is off until you turn it on, and it must be turned on in Dormer's Settings on each device. Both devices need to be signed in to the same iCloud account, with iCloud Keychain on for passwords to follow. The SSH key Dormer makes is separate: each device has its own unless you turn on <strong>Use one key on all my devices</strong>, on each device, on the key's page in Dormer's Settings.</p>
 
 <h2>Getting in touch</h2>
 <p>Write to <a href="mailto:support@getdormer.app">support@getdormer.app</a>. It helps to say:</p>
@@ -98,7 +107,7 @@
 </main>
 
 <footer>
-  <p>Dormer is made by Bee IT Ltd. Windows is a trademark of Microsoft. iPhone, iPad, Mac, iCloud and Face ID are trademarks of Apple.</p>
+  <p>Dormer is made by Bee IT Ltd. Windows is a trademark of Microsoft. iPhone, iPad, Mac, iCloud, Face ID and Touch ID are trademarks of Apple.</p>
 </footer>
 
 </body>
