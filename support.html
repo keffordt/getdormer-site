@@ -66,7 +66,13 @@
 <p>For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
 
 <h3>No sound</h3>
-<p>If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop: that is a setting on the PC. Macs and other VNC computers do not send sound.</p>
+<p>If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop: that is a setting on the PC. A Mac sends sound through the free <a href="mac.html">Dormer Host</a> app. Other VNC computers do not send sound.</p>
+
+<h3>A Mac's picture is slow</h3>
+<p>Screen Sharing sends its picture slowly. Install <a href="mac.html">Dormer Host</a> on the Mac and pair it from the Mac's form in Dormer: the Mac's screen then comes as video, which is far smoother, and its sound plays on your device. If it is paired and still slow, check Dormer Host is open on the Mac, and that macOS has allowed it to record the screen: System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording.</p>
+
+<h3>A terminal will not scroll in tmux</h3>
+<p>A terminal scrolls back with a drag, in tmux and other full-screen programs too. If it does not, open the terminal's form in Dormer, check <strong>Scroll back in full-screen programs</strong> is on, then disconnect and connect again. If tmux has its mouse setting on, a drag is sent to tmux as its scroll wheel instead.</p>
 
 <h3>iOS keeps asking whether Dormer may paste</h3>
 <p>Open Settings, find Dormer, and set Paste from Other Apps to Allow.</p>
@@ -87,7 +93,7 @@
 <p>After a connection by name fails, the small print under the message says what the name came to on the network you are on, or that the network does not know the name. If the network does not know it, the name is not one your router or name server gives out: use the name it does give, or the number. If it gives an address that is not the computer's, the name is out of date on your network. Send us that line if you would like help.</p>
 
 <h3>Going back to a computer I left open</h3>
-<p>Up to four computers can be open at once. They are at the top of the list, in a row called <strong>Open now</strong>: tap one to go back to it, or its red × to disconnect it. From a desktop, the button with two squares in the round menu shows the same cards; in a terminal, tap the computer's name. iOS stops every connection a while after you leave Dormer itself.</p>
+<p>Up to four computers can be open at once. They are at the top of the list, in a row called <strong>Open now</strong>: tap one to go back to it, or its red × to disconnect it. From a desktop, the button with two squares in the round menu shows the same cards; a terminal has the same button in its strip, beside Disconnect. iOS stops every connection a while after you leave Dormer itself.</p>
 
 <h3>My computers are not on my other device</h3>
 <p>Syncing is off until you turn it on, and it must be turned on in Dormer's Settings on each device. Both devices need to be signed in to the same iCloud account, with iCloud Keychain on for passwords to follow. The SSH key Dormer makes is separate: each device has its own unless you turn on <strong>Use one key on all my devices</strong>, on each device, on the key's page in Dormer's Settings.</p>

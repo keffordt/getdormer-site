@@ -35,6 +35,7 @@
 <li><a href="#using-a-desktop">Using a desktop</a></li>
 <li><a href="#the-keyboard">The keyboard</a></li>
 <li><a href="#copying-files-and-sound">Copying, files and sound</a></li>
+<li><a href="#sound-and-a-faster-picture-from-a-mac">Sound and a faster picture from a Mac</a></li>
 <li><a href="#propped-up-like-a-laptop">Propped up like a laptop</a></li>
 <li><a href="#on-an-ipad-with-a-trackpad-or-mouse">On an iPad, with a trackpad or mouse</a></li>
 <li><a href="#on-a-monitor-or-tv">On a monitor or TV</a></li>
@@ -53,7 +54,7 @@
 <ul>
 <li>An iPhone with iOS 27.2 or later, or an iPad with iPadOS 27.2 or later. Dormer works on any iPhone or iPad, and makes the most of iPhone Duo.</li>
 <li>For a <strong>Windows PC</strong>: Windows 10 or 11 Pro, Enterprise or Education, or Windows Server, with Remote Desktop turned on (Settings &gt; System &gt; Remote Desktop). Windows Home cannot accept Remote Desktop connections.</li>
-<li>For a <strong>Mac</strong>: Screen Sharing turned on (System Settings &gt; General &gt; Sharing), and the short name and password of an account on the Mac.</li>
+<li>For a <strong>Mac</strong>: Screen Sharing turned on (System Settings &gt; General &gt; Sharing), and the short name and password of an account on the Mac. For its sound and a much smoother picture, add the free <strong>Dormer Host</strong> app on the Mac (macOS 14.2 or later): see <a href="#sound-and-a-faster-picture-from-a-mac">Sound and a faster picture from a Mac</a>.</li>
 <li>For <strong>another computer</strong> (Linux, a Raspberry Pi and so on): a VNC server running on it.</li>
 <li>For a <strong>terminal</strong>: an SSH server on the computer. Most Linux computers, Raspberry Pis and Macs have one, though it may need switching on.</li>
 <li>The phone and the computer on the same network, or a VPN on the phone that reaches the computer's network. Dormer has no servers of its own: it connects straight to your computer.</li>
@@ -148,7 +149,28 @@
 <p><strong>Files from the PC.</strong> Copy files in Windows, open the round menu, and tap the blue button with a down arrow. They are saved in the Files app, under <strong>On My iPhone &gt; Dormer &gt; From PC</strong>.</p>
 <p><strong>Files to the PC.</strong> In the Files app, touch and hold a file and choose <strong>Copy</strong>. Back in Dormer, paste it into a folder on the PC (right-click and Paste, or Ctrl+V). This works for files, not folders.</p>
 <p><strong>Sound</strong> from the PC plays through the phone, even with the ring switch on silent. If the PC shows a speaker with a cross in its taskbar, Windows is not allowing sound over Remote Desktop: that is a setting on the PC.</p>
-<p>Copying works with Windows PCs over Remote Desktop. With a Mac or another VNC computer you can copy text, but files and sound are not available.</p>
+<p>Copying works with Windows PCs over Remote Desktop. With a Mac or another VNC computer you can copy text, but files are not available. A Mac's sound needs Dormer Host, below; other VNC computers have no sound.</p>
+<h2 id="sound-and-a-faster-picture-from-a-mac">Sound and a faster picture from a Mac</h2>
+<p>Screen Sharing, which is how Dormer reaches a Mac, carries no sound and sends its picture slowly. <strong>Dormer Host</strong> is a small free app for the Mac that fixes both. It sits in the Mac's menu bar and sends your iPhone or iPad the Mac's sound, and its screen as video, which makes moving windows and playing video far smoother. The keyboard and pointer still go through Screen Sharing, so leave that switched on.</p>
+<p><strong>On the Mac</strong> (macOS 14.2 or later):</p>
+<ol>
+<li>Download Dormer Host from <a href="https://getdormer.app/mac.html">getdormer.app/mac.html</a>, open the download and drag <strong>Dormer Host</strong> to the Applications folder.</li>
+<li>Open it. A small Dormer icon appears in the menu bar: there is no window. Turn on <strong>Open at login</strong> there if you would like it always ready.</li>
+</ol>
+<p><strong>On the iPhone or iPad</strong>, pair once:</p>
+<ol>
+<li>Edit the Mac in Dormer (touch and hold it, then <strong>Edit</strong>) and tap <strong>Pair with Dormer Host</strong>. If Dormer has already noticed Dormer Host on a saved Mac, the list says <strong>Better with Dormer Host</strong> at the top, with a <strong>Pair</strong> button, instead.</li>
+<li>The Mac shows six digits under its menu-bar icon. Type them into Dormer.</li>
+<li>On the Mac, choose <strong>Allow</strong>.</li>
+</ol>
+<p>From then on, the sound and the faster picture start by themselves whenever you connect to that Mac. The first time, macOS asks on the Mac for permission to record its sound and its screen: allow both, in System Settings &gt; Privacy &amp; Security, and reopen Dormer Host if macOS asks you to.</p>
+<p>Once paired, the Mac's form in Dormer has two switches:</p>
+<ul>
+<li><strong>Silence the Mac while listening</strong>: the Mac's own speakers stay quiet while you are connected, and play again when you disconnect.</li>
+<li><strong>Faster picture from Dormer Host</strong>: on to start with. Turn it off to go back to Screen Sharing's picture; it changes the next time you connect.</li>
+</ul>
+<p><strong>Unpair from Dormer Host</strong> on the same form unpairs it. On the Mac, the menu-bar icon lists the devices that are paired, each with a <strong>×</strong> to remove it. Dormer Host shows each device by the name in Dormer's Settings, under <strong>This iPhone's name</strong>.</p>
+<p>Everything between the Mac and your device is encrypted with a key made when you paired, and goes straight from one to the other over your own network or VPN. Nothing goes to Dormer: there are no Dormer servers. The faster picture shows the Mac's main screen.</p>
 <h2 id="propped-up-like-a-laptop">Propped up like a laptop</h2>
 <p>Stand an iPhone Duo half-open, like a small laptop. The desktop moves to the top half, and the bottom half becomes a full PC keyboard.</p>
 <div class="figure tall"><div class="device"><img src="img/10-laptop-trackpad.jpg" alt="The laptop pose with Dormer&#x27;s trackpad on the bottom half" loading="lazy"></div></div>
@@ -157,6 +179,9 @@
 <li>The key with a hand on it, beside AltGr, swaps the keyboard for a <strong>trackpad</strong> with left and right buttons. The keyboard button there swaps back. Hold a mouse button with one thumb and move on the trackpad with the other to drag.</li>
 <li>Each key gives a small tick, which you can turn off in Settings.</li>
 </ul>
+<p><strong>Trackpad gestures.</strong> On Dormer's trackpad, and on the whole screen in Trackpad mode, three or four fingers do what they do on the computer's own trackpad. Dormer sends the computer its standard keyboard shortcut for each, so a shortcut you have changed or switched off on the computer will do nothing.</p>
+<p>| Gesture | On a Mac | On a Windows PC | |---|---|---| | Three fingers up | Mission Control | Task View | | Three fingers down | The app's windows | Show the desktop | | Three fingers left or right | The next or previous desktop | Switch between apps | | Four fingers left or right | The same | The next or previous desktop | | Three-finger tap | Look up the word under the pointer | Search | | Four-finger tap | Show the desktop | Notifications | | Four fingers spread apart | Show the desktop | | | Two fingers pinched or spread, on Dormer's trackpad | Zoom out or in | Zoom out or in |</p>
+<p>In Trackpad mode on the whole screen, pinching zooms Dormer's own picture, as before. Other computers reached by VNC have no gestures, as Dormer cannot know what their shortcuts are.</p>
 <p>Nothing of Dormer's runs across the fold: lists and forms stay on the top half.</p>
 <h2 id="on-an-ipad-with-a-trackpad-or-mouse">On an iPad, with a trackpad or mouse</h2>
 <p>On an iPad the desktop fills the screen in either orientation, and everything else in this guide works the same way. The list keeps your folders down the side; the button at the top left hides them for more room.</p>
@@ -175,7 +200,7 @@
 <p>To keep an eye on the computer while you use another app, <strong>swipe up to leave Dormer during a session</strong>: the desktop carries on in a small floating window. You can also tap the <strong>Picture in Picture</strong> button in the round menu while still in Dormer. Either way, the desktop floats and Dormer goes back to your list of computers.</p>
 <p><strong>Several computers open at once.</strong> You can leave a computer connected and open another: up to four at a time, desktops and terminals alike.</p>
 <ul>
-<li><strong>From a desktop</strong>, open the round menu and tap the button with two squares. <strong>In a terminal</strong>, tap the computer's name at the left of the strip.</li>
+<li><strong>From a desktop</strong>, open the round menu and tap the button with two squares. <strong>In a terminal</strong>, tap the same two-squares button in the strip, beside Disconnect.</li>
 <li>Cards come up for every computer that is open, each with a picture of it. Tap one to go to it. Tap <strong>All computers</strong> to go back to the list and leave this one connected. The red × on a card disconnects that computer.</li>
 <li>With the phone flat the cards lie along the bottom. Propped up like a laptop they take the bottom half, in place of the keyboard, until you tap <strong>Done</strong>.</li>
 <li><strong>In the list</strong>, the same cards are in a row called <strong>Open now</strong> at the top. Tapping an open computer in the list takes you back to it too.</li>
@@ -193,9 +218,10 @@
 <li><strong>A key of my own</strong>: bring in a private key you already use, from the Files app or pasted as text, with its passphrase if it has one.</li>
 </ul>
 <div class="figure"><div class="device"><img src="img/04-terminal.jpg" alt="A terminal session" loading="lazy"></div></div>
-<p><strong>In the terminal</strong>, the strip along the top has smaller and larger text, Paste, <strong>Snippets</strong> ({ }), Files, the keyboard and Disconnect (red). Snippets are commands you use often, one list for every terminal: tap one to type it, then press Return yourself. <strong>Edit snippets…</strong> adds, changes and reorders them, and with Sync on they reach your other devices. Each terminal can have its own <strong>Colours</strong> (Dark, Light, Solarized, Green screen), chosen on its form. With the phone flat, the iPhone's keyboard comes up with a bar above it: Ctrl and Alt apply to the next key, so Ctrl then C stops a program. Propped up like a laptop, Dormer's own keyboard fills the bottom half, with a Paste key beside AltGr.</p>
+<p><strong>In the terminal</strong>, the strip along the top has text size (tap it for larger or smaller), Paste, <strong>Snippets</strong> ({ }), Files, the keyboard, the open computers (two squares) and Disconnect (red). Snippets are commands you use often, one list for every terminal: tap one to type it, then press Return yourself. <strong>Edit snippets…</strong> adds, changes and reorders them, and with Sync on they reach your other devices. Each terminal can have its own <strong>Colours</strong> (Dark, Light, Solarized, Green screen), chosen on its form. With the phone flat, the iPhone's keyboard comes up with a bar above it: Ctrl and Alt apply to the next key, so Ctrl then C stops a program. Propped up like a laptop, Dormer's own keyboard fills the bottom half, with a Paste key beside AltGr.</p>
 <ul>
 <li><strong>Drag</strong> to scroll back through what has gone by.</li>
+<li><strong>In tmux</strong> and other programs that fill the screen, you can drag back and select in the same way. These programs ask for a second screen that keeps no history, and Dormer keeps the history anyway. A program's last screen then stays in the history when it ends: if you would rather it vanished, turn off <strong>Scroll back in full-screen programs</strong> on the terminal's form. If tmux has its mouse setting on (<code>set -g mouse on</code>), a drag is sent to tmux as its scroll wheel instead.</li>
 <li><strong>Pinch</strong> to change the text size.</li>
 <li><strong>Touch and hold</strong> to select text and copy it.</li>
 <li>Typing <code>exit</code> ends the session.</li>
@@ -278,7 +304,9 @@
 <li>Check that iOS is allowing Dormer on the local network: iPhone Settings &gt; Privacy &amp; Security &gt; Local Network &gt; Dormer.</li>
 </ul>
 <p><strong>The password is refused (Windows).</strong> For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
-<p><strong>No sound.</strong> If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop. VNC computers have no sound.</p>
+<p><strong>No sound.</strong> If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop. A Mac needs Dormer Host, paired, with its permission to record sound allowed on the Mac. Other VNC computers have no sound.</p>
+<p><strong>A Mac's picture is slow, or Dormer Host is not found.</strong> Check Dormer Host is open on the Mac (its icon is in the menu bar), that the Mac is paired on its form in Dormer, and that macOS has allowed it to record the screen: System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording. Dormer Host listens on port 47823, which a firewall or VPN must let through.</p>
+<p><strong>A terminal will not scroll in tmux.</strong> Check <strong>Scroll back in full-screen programs</strong> is on, on the terminal's form, then disconnect and connect again.</p>
 <p><strong>iOS keeps asking to paste.</strong> iPhone Settings &gt; Dormer &gt; Paste from Other Apps &gt; Allow.</p>
 <p><strong>A warning that a certificate or key has changed.</strong> Only trust it if you know why: for example, the computer was reinstalled. Otherwise, cancel.</p>
 <p><strong>The note at the top of the list.</strong> After a connection fails, the list shows why, with a technical line in small print beneath. That small line is the most useful thing to include if you ask for help. If you connected by the computer's name, it also says what that name came to on the network you are on, or that the network does not know the name: that tells a wrong or unknown name apart from a computer that is simply off. The note goes after a minute, or when you tap its <strong>×</strong>.</p>
