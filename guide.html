@@ -151,7 +151,7 @@
 <p><strong>Sound</strong> from the PC plays through the phone, even with the ring switch on silent. If the PC shows a speaker with a cross in its taskbar, Windows is not allowing sound over Remote Desktop: that is a setting on the PC.</p>
 <p>Copying works with Windows PCs over Remote Desktop. With a Mac or another VNC computer you can copy text, but files are not available. A Mac's sound needs Dormer Host, below; other VNC computers have no sound.</p>
 <h2 id="sound-and-a-faster-picture-from-a-mac">Sound and a faster picture from a Mac</h2>
-<p>Screen Sharing, which is how Dormer reaches a Mac, carries no sound and sends its picture slowly. <strong>Dormer Host</strong> is a small free app for the Mac that fixes both. It sits in the Mac's menu bar and sends your iPhone or iPad the Mac's sound, and its screen as video, which makes moving windows and playing video far smoother. The keyboard and pointer still go through Screen Sharing, so leave that switched on.</p>
+<p>Screen Sharing, which is how Dormer reaches a Mac, carries no sound and sends its picture slowly. <strong>Dormer Host</strong> is a small free app for the Mac that fixes both. It sits in the Mac's menu bar and sends your iPhone or iPad the Mac's sound, and its screen as video, which makes moving windows and playing video far smoother. Leave Screen Sharing switched on: it is how you sign in and get past the Mac's lock screen.</p>
 <p><strong>On the Mac</strong> (macOS 14.2 or later):</p>
 <ol>
 <li>Download Dormer Host from <a href="https://getdormer.app/mac.html">getdormer.app/mac.html</a>, open the download and drag <strong>Dormer Host</strong> to the Applications folder.</li>
@@ -164,6 +164,7 @@
 <li>On the Mac, choose <strong>Allow</strong>.</li>
 </ol>
 <p>From then on, the sound and the faster picture start by themselves whenever you connect to that Mac. The first time, macOS asks on the Mac for permission to record its sound and its screen: allow both, in System Settings &gt; Privacy &amp; Security, and reopen Dormer Host if macOS asks you to.</p>
+<p><strong>The keyboard and pointer.</strong> Dormer Host can work these itself too. Click its icon in the Mac's menu bar, choose <strong>Allow keyboard and pointer…</strong>, and turn Dormer Host on under Accessibility in System Settings. This is optional: without it, or while the Mac is locked, they go through Screen Sharing as before.</p>
 <p>Once paired, the Mac's form in Dormer has two switches:</p>
 <ul>
 <li><strong>Silence the Mac while listening</strong>: the Mac's own speakers stay quiet while you are connected, and play again when you disconnect.</li>
@@ -176,8 +177,9 @@
 <div class="figure tall"><div class="device"><img src="img/10-laptop-trackpad.jpg" alt="The laptop pose with Dormer&#x27;s trackpad on the bottom half" loading="lazy"></div></div>
 <ul>
 <li><strong>Ctrl, Alt, Win, Shift and AltGr</strong> apply to the next key, and light up while they wait.</li>
+<li><strong>Tap Shift twice quickly to lock it</strong>: every key is then shifted, and the key shows a lock, until you tap Shift again. The Shift on the key bar above the iPhone's keyboard does the same.</li>
 <li>The key with a hand on it, beside AltGr, swaps the keyboard for a <strong>trackpad</strong> with left and right buttons. The keyboard button there swaps back. Hold a mouse button with one thumb and move on the trackpad with the other to drag.</li>
-<li>Each key gives a small tick, which you can turn off in Settings.</li>
+<li>Each key gives a small tick, which you can turn off in Settings, and lights for a moment as it is pressed.</li>
 </ul>
 <p><strong>Trackpad gestures.</strong> On Dormer's trackpad, and on the whole screen in Trackpad mode, three or four fingers do what they do on the computer's own trackpad. Dormer sends the computer its standard keyboard shortcut for each, so a shortcut you have changed or switched off on the computer will do nothing.</p>
 <p>| Gesture | On a Mac | On a Windows PC | |---|---|---| | Three fingers up | Mission Control | Task View | | Three fingers down | The app's windows | Show the desktop | | Three fingers left or right | The next or previous desktop | Switch between apps | | Four fingers left or right | The same | The next or previous desktop | | Three-finger tap | Look up the word under the pointer | Search | | Four-finger tap | Show the desktop | Notifications | | Four fingers spread apart | Show the desktop | | | Two fingers pinched or spread, on Dormer's trackpad | Zoom out or in | Zoom out or in |</p>
@@ -306,6 +308,8 @@
 <p><strong>The password is refused (Windows).</strong> For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
 <p><strong>No sound.</strong> If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop. A Mac needs Dormer Host, paired, with its permission to record sound allowed on the Mac. Other VNC computers have no sound.</p>
 <p><strong>A Mac's picture is slow, or Dormer Host is not found.</strong> Check Dormer Host is open on the Mac (its icon is in the menu bar), that the Mac is paired on its form in Dormer, and that macOS has allowed it to record the screen: System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording. Dormer Host listens on port 47823, which a firewall or VPN must let through.</p>
+<p><strong>A Mac refuses your password at its lock screen.</strong> Up to build 14, capitals and shifted symbols typed on Dormer's own keyboard arrived unshifted there. Update Dormer: it is fixed from build 15.</p>
+<p><strong>A Mac's picture breaks into blocks, or stays on the sign-in screen after you sign in.</strong> Update Dormer, and Dormer Host on the Mac, to their latest versions. Until then, disconnect and connect again.</p>
 <p><strong>A terminal will not scroll in tmux.</strong> Check <strong>Scroll back in full-screen programs</strong> is on, on the terminal's form, then disconnect and connect again.</p>
 <p><strong>iOS keeps asking to paste.</strong> iPhone Settings &gt; Dormer &gt; Paste from Other Apps &gt; Allow.</p>
 <p><strong>A warning that a certificate or key has changed.</strong> Only trust it if you know why: for example, the computer was reinstalled. Otherwise, cancel.</p>

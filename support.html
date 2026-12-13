@@ -65,6 +65,12 @@
 <h3>Windows refuses the password</h3>
 <p>For a Microsoft account, the user name is <code>MicrosoftAccount\</code> followed by your email address, and the password is the account's real password, not a Windows Hello PIN. If your account has no password at all, set up a local account on the PC for Remote Desktop.</p>
 
+<h3>A Mac refuses the password at its lock screen</h3>
+<p>Up to build 14, capital letters and shifted symbols typed on Dormer's own keyboard reached a Mac's lock screen unshifted, so a password with either was refused. This is fixed in build 15: update Dormer. Typing on the iPhone's own keyboard was not affected.</p>
+
+<h3>A Mac's picture breaks into blocks, or stays on the sign-in screen</h3>
+<p>Both are fixed. Update Dormer to build 15 or later for the blocks, and Dormer Host on the Mac to 0.2.0 or later, from the <a href="mac.html">Dormer Host</a> page, for the sign-in screen. Until then, disconnecting and connecting again puts the picture right.</p>
+
 <h3>No sound</h3>
 <p>If the PC's speaker icon shows a cross, Windows is set not to play sound over Remote Desktop: that is a setting on the PC. A Mac sends sound through the free <a href="mac.html">Dormer Host</a> app. Other VNC computers do not send sound.</p>
 
