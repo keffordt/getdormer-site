@@ -78,7 +78,7 @@
 <p>Screen Sharing sends its picture slowly. Install <a href="mac.html">Dormer Host</a> on the Mac and pair it from the Mac's form in Dormer: the Mac's screen then comes as video, which is far smoother, and its sound plays on your device. If it is paired and still slow, check Dormer Host is open on the Mac, and that macOS has allowed it to record the screen: System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording.</p>
 
 <h3>A terminal will not scroll in tmux</h3>
-<p>A terminal scrolls back with a drag, in tmux and other full-screen programs too. If it does not, open the terminal's form in Dormer, check <strong>Scroll back in full-screen programs</strong> is on, then disconnect and connect again. This is so whatever tmux's mouse setting. With the switch off, a program that takes the mouse is sent a drag as its scroll wheel.</p>
+<p>In tmux and other programs that fill the screen, a drag is passed to the program, as other terminal apps do. With tmux's mouse setting on, which newer versions of tmux have unless it is turned off, tmux takes the drag: it scrolls its own history, or passes the drag to a program inside it that takes the mouse, and does nothing over one that does not, such as <code>less</code>. With it off (<code>set -g mouse off</code>), tmux is sent the arrow keys, which scroll a program running inside it but not tmux itself. To have Dormer keep and scroll its own history instead, open the terminal's form in Dormer, turn on <strong>Scroll back in full-screen programs</strong>, then disconnect and connect again.</p>
 
 <h3>iOS keeps asking whether Dormer may paste</h3>
 <p>Open Settings, find Dormer, and set Paste from Other Apps to Allow.</p>

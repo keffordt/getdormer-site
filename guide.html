@@ -138,8 +138,11 @@
 <p>Tap the keyboard button in the round menu. The iPhone's keyboard comes up with a bar of the PC's keys above it.</p>
 <ul>
 <li><strong>Ctrl, Alt, Win and Shift</strong> apply to the next key you tap: Ctrl then C is Ctrl+C. They light up while they wait. Tap Win twice for the Start menu.</li>
-<li><strong>Fn</strong> swaps the bar for F1 to F12.</li>
-<li>The bar also has Esc, Tab, the arrow keys, Delete, Home, End, Page Up and Page Down.</li>
+<li><strong>Tap Shift twice quickly to hold it</strong> for every key, for selecting with the arrows, and once more to let it go. For capitals, use the iPhone keyboard's own Shift.</li>
+<li><strong>Fn</strong> shows F1 to F12 beside Ctrl, Alt and Shift, and the bar goes back once one is pressed.</li>
+<li><strong>On a Mac, Fn shows the Mac's own keys first</strong>: brightness, Mission Control, Spotlight, play and volume, then F1 to F12. The bar stays as it is after one of those, so volume can be tapped more than once.</li>
+<li>The bar also has Esc, Tab, the arrow keys, Home, End, Page Up, Page Down and Delete. It scrolls sideways: an arrow at its edge shows there is more. A key repeats while held.</li>
+<li>A shortcut can use a symbol from the iPhone's keyboard: Ctrl then minus is Ctrl and minus.</li>
 <li>The first key on the bar puts the keyboard away.</li>
 </ul>
 <p>Connected to a Mac, the bar shows control, option, command and shift, and the symbol keys of a UK Mac keyboard.</p>
@@ -177,7 +180,10 @@
 <div class="figure tall"><div class="device"><img src="img/10-laptop-trackpad.jpg" alt="The laptop pose with Dormer&#x27;s trackpad on the bottom half" loading="lazy"></div></div>
 <ul>
 <li><strong>Ctrl, Alt, Win, Shift and AltGr</strong> apply to the next key, and light up while they wait.</li>
-<li><strong>Tap Shift twice quickly to lock it</strong>: every key is then shifted, and the key shows a lock, until you tap Shift again. The Shift on the key bar above the iPhone's keyboard does the same.</li>
+<li><strong>Caps locks capitals</strong> and lights while it is on. Two quick taps of Shift do the same. Numbers stay numbers, and Shift then gives a small letter, as on a real keyboard.</li>
+<li><strong>Each key shows both its characters</strong>, the one Shift gives small above the other.</li>
+<li><strong>Fn</strong>, beside the up arrow, turns the arrows into Home, End, Page Up and Page Down, and backspace into Del, until you tap it again.</li>
+<li><strong>On a Mac, the top row is the Mac's own keys</strong>, as on its keyboard: brightness, Mission Control, Spotlight, previous, play or pause, next, mute and volume, each with its F-number small beneath. Tap Fn for F1 to F12. Mission Control and Spotlight work with any Mac. The others need Dormer Host on the Mac with control allowed, and are faint without it. While the Mac's sound is playing on your iPhone, the volume and mute keys change how loud you hear it, since the Mac's own volume does not.</li>
 <li>The key with a hand on it, beside AltGr, swaps the keyboard for a <strong>trackpad</strong> with left and right buttons. The keyboard button there swaps back. Hold a mouse button with one thumb and move on the trackpad with the other to drag.</li>
 <li>Each key gives a small tick, which you can turn off in Settings, and lights for a moment as it is pressed.</li>
 </ul>
@@ -223,7 +229,7 @@
 <p><strong>In the terminal</strong>, the strip along the top has text size (tap it for larger or smaller), Paste, <strong>Snippets</strong> ({ }), Files, the keyboard, the open computers (two squares) and Disconnect (red). Snippets are commands you use often, one list for every terminal: tap one to type it, then press Return yourself. <strong>Edit snippets…</strong> adds, changes and reorders them, and with Sync on they reach your other devices. Each terminal can have its own <strong>Colours</strong> (Dark, Light, Solarized, Green screen), chosen on its form. With the phone flat, the iPhone's keyboard comes up with a bar above it: Ctrl and Alt apply to the next key, so Ctrl then C stops a program. Propped up like a laptop, Dormer's own keyboard fills the bottom half, with a Paste key beside AltGr.</p>
 <ul>
 <li><strong>Drag</strong> to scroll back through what has gone by.</li>
-<li><strong>In tmux</strong> and other programs that fill the screen, you can drag back and select in the same way. These programs ask for a second screen that keeps no history, and Dormer keeps the history anyway. A program's last screen then stays in the history when it ends: if you would rather it vanished, turn off <strong>Scroll back in full-screen programs</strong> on the terminal's form. This is so whatever tmux's mouse setting. With the switch off, a program that takes the mouse (tmux with <code>set -g mouse on</code>, or vim with its mouse on) is sent a drag as its scroll wheel.</li>
+<li><strong>In tmux, vim, less</strong> and other programs that fill the screen, a drag is passed to the program, which scrolls its own text, as other terminal apps do. It goes as the scroll wheel if the program takes the mouse (tmux with <code>set -g mouse on</code>, or vim with its mouse on) and as the up and down arrow keys if not. To have Dormer keep its own history of such a program and scroll that, as in a plain shell, turn on <strong>Scroll back in full-screen programs</strong> on the terminal's form: the whole screen then moves, and a program's last screen stays in the history when it ends.</li>
 <li><strong>Pinch</strong> to change the text size.</li>
 <li><strong>Touch and hold</strong> to select text and copy it.</li>
 <li>Typing <code>exit</code> ends the session.</li>
@@ -310,7 +316,7 @@
 <p><strong>A Mac's picture is slow, or Dormer Host is not found.</strong> Check Dormer Host is open on the Mac (its icon is in the menu bar), that the Mac is paired on its form in Dormer, and that macOS has allowed it to record the screen: System Settings &gt; Privacy &amp; Security &gt; Screen &amp; System Audio Recording. Dormer Host listens on port 47823, which a firewall or VPN must let through.</p>
 <p><strong>A Mac refuses your password at its lock screen.</strong> Up to build 14, capitals and shifted symbols typed on Dormer's own keyboard arrived unshifted there. Update Dormer: it is fixed from build 15.</p>
 <p><strong>A Mac's picture breaks into blocks, or stays on the sign-in screen after you sign in.</strong> Update Dormer, and Dormer Host on the Mac, to their latest versions. Until then, disconnect and connect again.</p>
-<p><strong>A terminal will not scroll in tmux.</strong> Check <strong>Scroll back in full-screen programs</strong> is on, on the terminal's form, then disconnect and connect again.</p>
+<p><strong>A terminal will not scroll in tmux.</strong> A drag is passed to tmux. With tmux's mouse setting on, which newer versions of tmux have unless it is turned off, tmux takes the drag: it scrolls its own history, or passes the drag to a program inside it that takes the mouse, and does nothing over one that does not, such as <code>less</code>. With it off (<code>set -g mouse off</code>), tmux is sent the arrow keys, which scroll a program running inside it but not tmux itself. Or turn on <strong>Scroll back in full-screen programs</strong> on the terminal's form, then disconnect and connect again: Dormer then keeps and scrolls its own history.</p>
 <p><strong>iOS keeps asking to paste.</strong> iPhone Settings &gt; Dormer &gt; Paste from Other Apps &gt; Allow.</p>
 <p><strong>A warning that a certificate or key has changed.</strong> Only trust it if you know why: for example, the computer was reinstalled. Otherwise, cancel.</p>
 <p><strong>The note at the top of the list.</strong> After a connection fails, the list shows why, with a technical line in small print beneath. That small line is the most useful thing to include if you ask for help. If you connected by the computer's name, it also says what that name came to on the network you are on, or that the network does not know the name: that tells a wrong or unknown name apart from a computer that is simply off. The note goes after a minute, or when you tap its <strong>×</strong>.</p>
